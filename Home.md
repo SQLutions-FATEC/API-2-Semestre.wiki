@@ -12,8 +12,6 @@
 | ![Tiago-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/8d723d1e-b82a-4b1c-9861-28daef885b3e) |
 | **[Tiago](https://github.com/TiagoTReis) - Dev** |
 
-### 📑 Rituais
-
 
 ### 🤝 Acordos de permanência no time
 
