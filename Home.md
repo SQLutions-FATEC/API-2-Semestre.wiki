@@ -1,4 +1,4 @@
-# Bem vindo à documentação do projeto API-1-Semestre!
+# Bem vindo à documentação do projeto API-2-Semestre!
 
 ## 👥 Equipe
 |  |  |  |
