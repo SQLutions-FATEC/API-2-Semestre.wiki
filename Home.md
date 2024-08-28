@@ -11,7 +11,7 @@
 | **[João](https://github.com/joaopaulista) - Dev** | **[Lucas](https://github.com/JayWeinberg123) - Dev** | **[Tiago](https://github.com/TiagoTReis) - Dev** |
 
 ### 🤝 Acordos de permanência no time
-Os critérios serão testados até dia xx/xx, após esta data, não serão alterados
+Os critérios serão testados até dia 29/09, após esta data, não serão alterados
 - Atender as dailies presenciais (máx. de falta sem justificativa - 3 / máx. de falta sem aviso prévio - 3)
 - Atender as dailies escritas (máx. de ausência - 3)
 - Atender as reviews (máx. de ausência - 1)
