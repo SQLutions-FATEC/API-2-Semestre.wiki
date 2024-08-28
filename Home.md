@@ -10,9 +10,14 @@
 | ![Joao-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/26f4867a-258e-45a9-8a5d-58693ce5b3bc) | ![Lucas-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/2b943582-fec3-4138-9092-ab89e29306ba) | ![Tiago-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/8d723d1e-b82a-4b1c-9861-28daef885b3e) |
 | **[João](https://github.com/joaopaulista) - Dev** | **[Lucas](https://github.com/JayWeinberg123) - Dev** | **[Tiago](https://github.com/TiagoTReis) - Dev** |
 
-
 ### 🤝 Acordos de permanência no time
-
+Os critérios serão testados até dia xx/xx, após esta data, não serão alterados
+- Atender as dailies presenciais (máx. de falta sem justificativa - 3 / máx. de falta sem aviso prévio - 3)
+- Atender as dailies escritas (máx. de ausência - 3)
+- Atender as reviews (máx. de ausência - 1)
+- Atender as plannings (máx. de ausência - 1)
+- Manter a tarefa consigo (não pedir ajuda) e não entregar NADA dela (não ter nem um commit sequer)
+- Manter a tarefa consigo (não pedir ajuda) e não entregar no prazo (máx. de 1)
 
 ## 🥅 Objetivo
 
